@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""csv2json — convert between CSV and JSON (list of objects).
+"""csv2json, convert between CSV and JSON (list of objects).
 
 CSV -> JSON with optional type inference (ints, floats, booleans, nulls).
 JSON -> CSV uses the union of object keys in first-seen order.
